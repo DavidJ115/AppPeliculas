@@ -1,0 +1,7 @@
+  <swiper-container slides-per-view="1.2" space-between="10" free-mode="true">
+    <swiper-slide *ngFor="let pelicula of peliculas">
+      <ion-card (click)="verDetalle(pelicula.id.toString())">
+        <img [src]= "pelicula.backdrop_path | imagenes" >
+      </ion-card>
+    </swiper-slide>
+  </swiper-container>
